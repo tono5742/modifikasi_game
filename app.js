@@ -7,7 +7,7 @@
             alert("Download akan segera dimulai!");
         }
 
-        let player = 1000;
+        let player = 3000;
 
         function addPlayer(){
             player++;

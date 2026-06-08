@@ -1,8 +1,8 @@
 :root{
-    --primary:#8b5cf6;
-    --dark:#0f172a;
-    --card:#1e293b;
-    --white:#ffffff;
+    --primary:#5cf66b;
+    --dark:#178c17;
+    --card:#3061b0;
+    --white:#ede8e8;
 }
 
 *{
@@ -18,7 +18,7 @@ body{
 }
 
 header{
-    background:#111827;
+    background:var(--primary);
     position:sticky;
     top:0;
 }
@@ -96,7 +96,7 @@ button{
 }
 
 button:hover{
-    opacity:0.8;
+    opacity:0.9;
 }
 
 .counter{
@@ -133,6 +133,7 @@ button:hover{
 
 .card:hover{
     transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
 }
 
 .video-section{
@@ -178,7 +179,7 @@ button:hover{
 }
 
 footer{
-    background:#111827;
+    background:var(--dark);
     text-align:center;
     padding:30px;
 }
